@@ -23,13 +23,7 @@
 - **正面 2.5D 引航员**：跑步、跳跃、眨眼、马尾惯性、抵达挥手，绑定当前航站
 - **项目站**：BUBU 与 NEXUS 两个真实可交互产品，站内预览后再跳转在线 Demo
 - **无障碍与性能**：支持 `prefers-reduced-motion`，移动端自动降低海面网格复杂度
-
-## 我的项目
-
-| 项目 | 说明 | 链接 |
-|------|------|------|
-| **BUBU** | AI Onboarding Journey，新员工 Day 1–90 入职系统原型 | [在线体验](https://zoey-od.github.io) |
-| **NEXUS** | AI Organizational，AI 驱动的组织管理协作工具 | [在线体验](https://zoey-od.github.io) |
+) |
 
 ## 技术栈
 
@@ -46,15 +40,5 @@ git clone https://github.com/zoey-od/zoey-od.github.io.git
 cd zoey-od.github.io
 open index.html   # 或直接双击 index.html
 ```
-
-3D 世界、样式、脚本、项目缩略图、个人照片与 PDF 简历均已本地打包，可离线浏览；项目在线体验与 GitHub 跳转需要联网。
-
-## 联系方式
-
-- **邮箱**：460829597@qq.com
-- **电话**：15859330896
-- **GitHub**：[@zoey-od](https://github.com/zoey-od)
-
----
 
 > 本项目为个人职业作品集，页面内容、人物形象与简历信息均为原创，请勿直接复用于其他用途。
