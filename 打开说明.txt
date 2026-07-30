@@ -1,0 +1,40 @@
+左一 & Zoey Zhao · Cinematic Career Archipelago V9
+
+打开方式
+1. 请先完整解压 ZIP。
+2. 双击根目录中的 index.html。
+3. 推荐使用最新版 Chrome、Edge 或 Safari，并开启硬件加速。
+
+主要入口
+- EXPLORE MY WORLD：进入 3D 职业群岛。
+- VIEW FULL PROFILE：跳过互动，直接阅读完整经历。
+- BROWSE PROJECTS：直接前往项目世界。
+- 顶部 PDF 简历：下载 assets/Zoey-Zhao-Resume.pdf。
+- Contact：查看邮箱、手机号、GitHub 与简历入口。
+
+探索操作
+- 鼠标滚轮 / 触控板上下滑动：依次切换六个职业航站。
+- 键盘左右方向键：切换上一站 / 下一站。
+- 点击底部航线坐标或左右按钮：直接导航。
+- 点击岛屿、坐标或场景地标：Zoey 会跑向安全位置，并做挥手、指引或庆祝动作。
+- 人才花园、业务港口、行业观测台和 AI 产品工坊不会再进入空白预留页；点击后留在主群岛并显示真实经历线索。
+- 四个地标会在主群岛内分别触发雷达、航线与小船、行业Mapping或项目界面投影。
+- 点击经历坐标：打开完整经历。
+- 点击 BUBU / NEXUS 挂卡：先展开项目预览，再由用户决定是否进入在线项目。
+- 内容面板内部滚动时，不会误触发场景切换。
+- 手机端可上下轻扫切换航站。
+
+项目地址
+- BUBU：https://zoey-od.github.io/BUBU-AI-Onboarding/
+- NEXUS：https://zoey-od.github.io/AI-Organization-Collaboration-Tool/
+- GitHub：https://github.com/zoey-od
+
+离线说明
+- 3D 世界、样式、脚本、项目缩略图、个人照片与 PDF 简历均已放在 ZIP 内，可离线打开。
+- 项目在线体验与 GitHub 页面需要联网。
+- 英文字体在线可用时加载 Instrument Serif；离线时自动使用内置回退字体，不影响阅读与交互。
+
+无障碍与性能
+- 系统开启“减少动态效果”后，网站会自动减弱动画。
+- 移动端会降低海面网格复杂度；普通笔记本也使用更轻量的海面细分。
+- 若 3D 场景未显示，请确认浏览器已开启 WebGL 与硬件加速。

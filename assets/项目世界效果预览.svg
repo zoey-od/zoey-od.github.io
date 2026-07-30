@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+  <defs>
+    <linearGradient id="sky2" x2="0" y2="1"><stop stop-color="#91BEC0"/><stop offset=".48" stop-color="#F3C982"/><stop offset=".75" stop-color="#AEE7DB"/><stop offset="1" stop-color="#1A8895"/></linearGradient>
+    <linearGradient id="island" x2="0" y2="1"><stop stop-color="#9FB8A3"/><stop offset="1" stop-color="#557B69"/></linearGradient>
+    <filter id="shadow"><feDropShadow dx="0" dy="20" stdDeviation="18" flood-color="#163B3A" flood-opacity=".25"/></filter>
+  </defs>
+  <rect width="1440" height="900" fill="url(#sky2)"/>
+  <path d="M0 520Q200 480 390 530T770 516T1120 528T1440 495V900H0Z" fill="#1A8895"/>
+  <path d="M0 570Q180 532 360 576T730 560T1100 574T1440 548" fill="none" stroke="#AEE7DB" stroke-opacity=".42" stroke-width="8"/>
+  <ellipse cx="735" cy="690" rx="500" ry="175" fill="#C9B394" filter="url(#shadow)"/>
+  <ellipse cx="735" cy="640" rx="480" ry="155" fill="url(#island)"/>
+  <g fill="#F5F1E8"><ellipse cx="330" cy="680" rx="28" ry="14"/><ellipse cx="1145" cy="672" rx="38" ry="18"/></g>
+  <g fill="none" stroke-width="16" filter="url(#shadow)"><ellipse cx="515" cy="590" rx="150" ry="78" stroke="#E8A087"/><ellipse cx="955" cy="590" rx="150" ry="78" stroke="#D7F0E8"/></g>
+  <g stroke="#F5F1E8" stroke-opacity=".62"><path d="M515 668v62"/><path d="M955 668v62"/></g>
+  <g filter="url(#shadow)">
+    <rect x="365" y="710" width="300" height="145" rx="18" fill="#F5F1E8"/>
+    <rect x="805" y="710" width="300" height="145" rx="18" fill="#F5F1E8"/>
+    <rect x="375" y="720" width="280" height="75" rx="12" fill="#405D91"/>
+    <rect x="815" y="720" width="280" height="75" rx="12" fill="#9AB5C0"/>
+  </g>
+  <g font-family="Arial, Noto Sans SC" fill="#163B3A">
+    <text x="390" y="823" font-size="32" font-weight="700">BUBU</text><text x="390" y="844" font-size="12">AI 新员工入职体验系统 · 查看项目预览 ↗</text>
+    <text x="830" y="823" font-size="32" font-weight="700">NEXUS</text><text x="830" y="844" font-size="12">AI 原生组织协作与知识系统 · 查看项目预览 ↗</text>
+  </g>
+  <g font-family="Arial, Noto Sans SC" fill="#F5F1E8">
+    <text x="70" y="75" font-size="13" letter-spacing="4">05 · DESIGN PRODUCTS</text>
+    <text x="70" y="135" font-size="50" font-weight="600">把组织问题，转化为</text>
+    <text x="70" y="195" font-size="50" font-weight="600" fill="#FAD7A2">可体验、可验证的产品。</text>
+  </g>
+  <g transform="translate(730 590)">
+    <ellipse cy="67" rx="26" ry="8" fill="#163B3A" opacity=".2"/>
+    <circle cy="10" r="19" fill="#F0C4A4"/><path d="M-19 7Q0-24 19 7Q7-6 0-16Q-7-4-19 7" fill="#4B3933"/>
+    <path d="M-17 28Q0 17 17 28L22 74H-22Z" fill="#E8A087"/><path d="M-12 28Q0 39 12 28" fill="none" stroke="#AEE7DB" stroke-width="7"/>
+    <path d="M-12 72l-6 25M12 72l6 25" stroke="#F5F1E8" stroke-width="8" stroke-linecap="round"/>
+    <path d="M-16 38l-19 12M16 38l22-17" stroke="#F0C4A4" stroke-width="7" stroke-linecap="round"/>
+  </g>
+</svg>

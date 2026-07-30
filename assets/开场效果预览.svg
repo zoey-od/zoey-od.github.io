@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#79AAB5"/><stop offset=".54" stop-color="#F3C982"/><stop offset="1" stop-color="#E8A087"/></linearGradient>
+    <linearGradient id="sea" x2="0" y2="1"><stop stop-color="#AEE7DB"/><stop offset=".35" stop-color="#1A8895"/><stop offset="1" stop-color="#064B5F"/></linearGradient>
+    <radialGradient id="sun"><stop stop-color="#fff"/><stop offset=".25" stop-color="#F5F1E8"/><stop offset=".65" stop-color="#F3C982" stop-opacity=".45"/><stop offset="1" stop-color="#F3C982" stop-opacity="0"/></radialGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="18"/></filter>
+  </defs>
+  <rect width="1440" height="900" fill="url(#sky)"/>
+  <circle cx="1120" cy="130" r="145" fill="url(#sun)"/>
+  <path d="M0 470 Q170 438 350 476 T710 466 T1070 470 T1440 450V900H0Z" fill="url(#sea)"/>
+  <path d="M0 520 Q180 485 360 525 T730 510 T1090 524 T1440 500" fill="none" stroke="#F5F1E8" stroke-opacity=".28" stroke-width="6"/>
+  <path d="M850 565c120-92 277-91 388 4-67 68-302 74-388-4Z" fill="#557B69"/>
+  <path d="M901 562c88-61 208-62 286 0-88 25-198 28-286 0Z" fill="#9FB8A3"/>
+  <g fill="#F5F1E8" opacity=".82"><ellipse cx="932" cy="548" rx="18" ry="9"/><ellipse cx="1166" cy="551" rx="22" ry="10"/></g>
+  <path d="M100 704 C310 596 510 760 711 611 S1050 538 1275 657" fill="none" stroke="#F3C982" stroke-width="2" stroke-dasharray="8 13" opacity=".72"/>
+  <g fill="#F3C982"><circle cx="100" cy="704" r="6"/><circle cx="420" cy="677" r="6"/><circle cx="711" cy="611" r="6"/><circle cx="1000" cy="590" r="6"/><circle cx="1275" cy="657" r="6"/></g>
+  <rect x="70" y="55" width="1300" height="790" rx="28" fill="#163B3A" fill-opacity=".08" stroke="#F5F1E8" stroke-opacity=".26"/>
+  <g font-family="Arial, Noto Sans SC, sans-serif" fill="#F5F1E8">
+    <text x="105" y="105" font-size="14" letter-spacing="3">左一&amp;ZOEY ZHAO</text>
+    <text x="105" y="215" font-size="14" letter-spacing="4">PEOPLE · ORGANIZATIONS · AI PRODUCTS</text>
+    <text x="105" y="255" font-size="13" letter-spacing="2" opacity=".82">AI × 组织发展实践者</text>
+    <text x="105" y="350" font-size="64" font-weight="600">我不只关注 HR 怎么做，</text>
+    <text x="105" y="425" font-size="64" font-weight="600" fill="#FAD7A2">更关注组织如何更好地工作。</text>
+    <text x="105" y="500" font-size="18">把真实问题转化为制度、协作系统与 AI 产品。</text>
+    <text x="105" y="539" font-size="12" letter-spacing="3" opacity=".66">PEOPLE ARE THE BEGINNING. BETTER WORK IS THE DESTINATION.</text>
+  </g>
+  <g transform="translate(105 630)">
+    <rect width="230" height="62" rx="31" fill="#F5F1E8"/>
+    <text x="28" y="25" font-family="Arial" font-size="10" letter-spacing="2" fill="#163B3A">EXPLORE MY WORLD</text>
+    <text x="28" y="46" font-family="Arial, Noto Sans SC" font-size="15" font-weight="600" fill="#163B3A">进入我的职业世界</text>
+    <text x="200" y="39" font-family="Arial" font-size="24" fill="#163B3A">↗</text>
+  </g>
+  <g transform="translate(350 630)" fill="none" stroke="#F5F1E8" stroke-opacity=".62">
+    <rect width="180" height="62" rx="31"/><rect x="195" width="180" height="62" rx="31"/>
+  </g>
+  <g font-family="Arial, Noto Sans SC" fill="#F5F1E8" font-size="13"><text x="385" y="668">查看完整简历</text><text x="580" y="668">浏览代表项目</text></g>
+  <g transform="translate(1080 580)">
+    <ellipse cx="0" cy="62" rx="28" ry="8" fill="#163B3A" opacity=".22"/>
+    <circle cy="8" r="20" fill="#F0C4A4"/><path d="M-20 6Q0-27 20 6Q8-5 0-17Q-8-4-20 6" fill="#4B3933"/>
+    <path d="M-18 26Q0 16 18 26L23 72H-23Z" fill="#E8A087"/>
+    <path d="M-13 26Q0 38 13 26" fill="none" stroke="#AEE7DB" stroke-width="7"/>
+    <path d="M-12 72l-8 28M12 72l8 28" stroke="#F5F1E8" stroke-width="8" stroke-linecap="round"/>
+    <path d="M-18 36l-24-17M18 36l22-18" stroke="#F0C4A4" stroke-width="7" stroke-linecap="round"/>
+  </g>
+</svg>
