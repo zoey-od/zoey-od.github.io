@@ -1,4 +1,3 @@
-# 左一 & Zoey ZHAO
 
 > **AI × Organization Builder**
 
