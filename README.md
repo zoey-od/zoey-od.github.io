@@ -7,7 +7,6 @@
 ---
 
 - **Live Demo**：https://zoey-od.github.io/Zoey-Career-Voyage/
-- **PDF 简历**：`assets/Zoey-Zhao-Resume.pdf`（随仓库一并提供）
 
 ---
 
